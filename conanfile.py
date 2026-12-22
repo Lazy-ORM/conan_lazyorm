@@ -12,7 +12,7 @@ class lazyormRecipe(ConanFile):
     # Optional metadata
     license = "MIT"
     author = "mmjvox"
-    url = "https://github.com/mmjvox/lazy-orm-cpp"
+    url = "https://github.com/Lazy-ORM/lazy-orm-cpp"
     description = "A C++20 SQL query builder for PostgreSQL, MariaDB, and SQLite"
     topics = ("orm", "sql", "postgresql", "mariadb", "sqlite", "cpp20")
 
@@ -26,7 +26,7 @@ class lazyormRecipe(ConanFile):
 
     def source(self):
         get(self,
-            f"https://github.com/mmjvox/lazy-orm-cpp/archive/refs/tags/v{self.version}.tar.gz",
+            f"https://github.com/Lazy-ORM/lazy-orm-cpp/archive/refs/tags/v{self.version}.tar.gz",
             sha256="a217b372bd881296555f97236eb98b70881ebf0abe50699d4262c1c94c82e9a9",
             strip_root=True)
         get(self,

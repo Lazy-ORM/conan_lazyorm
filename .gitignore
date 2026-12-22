@@ -1,20 +1,98 @@
+# C++ build outputs
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.exp
+*.pch
+*.gch
+*.d
+*.dep
+
+# CMake
 CMakeLists.txt.user
 CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
+CMakeFiles/
+CMakeScripts/
+CMakePresets.json
+CMakeUserPresets.json
+Testing/
 Makefile
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
 CTestTestfile.cmake
-_deps
-CMakeUserPresets.json
-test_package/build/
+_deps/
+CPackConfig.cmake
+CPackSourceConfig.cmake
+_CPack_Packages/
 
-# CLion
+# Build directories (including tests)
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+lib/
+test_package/build/
+test_package/build-*/
+test_package/cmake-build-*/
+test_package/CMakeUserPresets.json
+tests/build/
+test/build/
+
+# Conan
+conanbuild*.sh
+conanbuild*.bat
+conanbuild*.ps1
+conanrun*.sh
+conanrun*.bat
+conanrun*.ps1
+deactivate_conan*.sh
+deactivate_conan*.bat
+deactivate_conan*.ps1
+conan_toolchain.cmake
+conandeps_legacy.cmake
+cmakedeps_macros.cmake
+conaninfo.txt
+conanbuildinfo.*
+conan.lock
+graph_info.json
+*-config.cmake
+*-config-version.cmake
+*-data.cmake
+*-Target-*.cmake
+*Targets.cmake
+generators/
+.conan/
+.conan2/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# CLion / IDEs
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #cmake-build-*
+.vscode/
+*.swp
+*.swo
+*~
