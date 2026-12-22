@@ -6,7 +6,7 @@ import os
 
 class lazyormRecipe(ConanFile):
     name = "lazyorm"
-    version = "1.1.0"
+    version = "1.2.0"
     package_type = "library"
 
     # Optional metadata
@@ -21,17 +21,17 @@ class lazyormRecipe(ConanFile):
     options = {"shared": [True, False], "fPIC": [True, False]}
     default_options = {"shared": False, "fPIC": True}
 
-    # lazy-variant submodule pinned by the v1.1.0 tag
-    lazy_variant_commit = "05a35f87d828b6e1c3b9a59b8789f5c0eb69eb70"
+    # lazy-variant submodule pinned by the v1.2.0 tag
+    lazy_variant_commit = "4a9fca85aca9eb01adadf8e6ef0d33d189024854"
 
     def source(self):
         get(self,
             f"https://github.com/Lazy-ORM/lazy-orm-cpp/archive/refs/tags/v{self.version}.tar.gz",
-            sha256="a217b372bd881296555f97236eb98b70881ebf0abe50699d4262c1c94c82e9a9",
+            sha256="4518cdb4050f0fac34a8f115056da370deff6416acd06fef4e0c41baff3fd972",
             strip_root=True)
         get(self,
             f"https://github.com/mmjvox/lazy-variant/archive/{self.lazy_variant_commit}.tar.gz",
-            sha256="fdd5f97261ad12a2f20881ff15aa7e0c485e3ab359f49f639fd33c3503caadb7",
+            sha256="7996af933d199d4a0cea863d0537adb805b7e6f950808720111d3de6d2d208e9",
             strip_root=True,
             destination="lazy-variant")
 
